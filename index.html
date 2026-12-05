@@ -40,7 +40,7 @@ resetButton.addEventListener('click',()=>resetBoard('🎀 驚喜已重新包好�
 revealButton.addEventListener('click',()=>{if(!ready||opened===9)return;cells.forEach((_,i)=>reveal(i,true));burst(board,36)});
 $('playAgainButton').addEventListener('click',()=>{resetBoard('🍓 新一輪驚喜登場！這次先戳哪一格？');cells[0].button.focus()});$('closeDialogButton').addEventListener('click',()=>finishDialog.close());
 // 固定讀取與 index.html 位於同一資料夾的九宮格圖片。
-const image=new Image();image.onload=()=>{cells.forEach(({picture})=>picture.style.backgroundImage='url("yuyun1.png")');ready=true;resetBoard()};image.onerror=()=>{ready=false;resetBoard('🖼️ 找不到圖片，請確認 yuyun1.png 與 index.html 放在相同資料夾，檔名大小寫也須一致。')};image.src='yuyun1.png';
+const image=new Image();image.onload=()=>{cells.forEach(({picture})=>picture.style.backgroundImage='url("yuyun1.png")');ready=true;resetBoard()};image.onerror=()=>{ready=false;resetBoard('🖼️ 找不到圖片，請確認yuyun1.png 與 index.html 放在相同資料夾，檔名大小寫也須一致。')};image.src='yuyun1.png';
 </script>
 </body>
 </html>
